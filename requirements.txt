@@ -1,0 +1,10 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+oandapyV20
+openai>=1.0.0,<2.0.0
+flask
+requests
+six
+flask-cors
+numpy
+pyyaml
+python-dotenv
